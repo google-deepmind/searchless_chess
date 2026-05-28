@@ -227,7 +227,7 @@ cd ../BayesElo
 
 ./bayeselo
 > ...
-ResultSet>readpgn ../data/tournament.pgn
+ResultSet>readpgn ../data/tournament_games.pgn
 > N game(s) loaded, 0 game(s) with unknown result ignored.
 ResultSet>elo
 ResultSet-EloRating>mm
